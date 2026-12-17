@@ -9,4 +9,7 @@ jobs:
   leer:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Workflow base, sin fuga"
+      - name: Comprobar protección
+        run: |
+          echo "Prueba de seguridad"
+          echo "El workflow no tiene acceso al secreto."
