@@ -1,9 +1,7 @@
 name: Fuga
-
 on:
   pull_request:
   workflow_dispatch:
-
 jobs:
   leer:
     runs-on: ubuntu-latest
